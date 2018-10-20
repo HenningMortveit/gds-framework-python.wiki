@@ -1,0 +1,1 @@
+This software is distributed according to the [Artistic License 2.0](https://opensource.org/licenses/Artistic-2.0).
